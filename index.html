@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Sound Doctor | Official Music, Videos & Store</title>
-  <!-- Gumroad Overlay Script (Lets buyers purchase right on your page) -->
   <script src="https://gumroad.com"></script>
   <style>
     :root {
@@ -14,7 +13,6 @@
       --text: #f4f6fb;
       --muted: #9aa4b8;
       --accent: #ff4d4d;
-      --accent-hover: #ff3333;
       --gumroad: #ff90e8;
     }
 
@@ -120,9 +118,6 @@
       font-size: 1.6rem;
       font-weight: 700;
       margin-bottom: 8px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
     }
 
     .section-sub {
@@ -147,21 +142,45 @@
       flex-direction: column;
     }
 
-    /* Responsive YouTube Video Wrapper */
-    .video-box {
+    /* Thumbnail Image Box with Play Badge */
+    .thumb-link {
       position: relative;
+      display: block;
       width: 100%;
       padding-top: 56.25%; /* 16:9 Aspect Ratio */
-      background: #000;
+      background: #111;
+      overflow: hidden;
     }
 
-    .video-box iframe {
+    .thumb-link img {
       position: absolute;
       top: 0;
       left: 0;
       width: 100%;
       height: 100%;
-      border: 0;
+      object-fit: cover;
+      transition: transform 0.25s ease;
+    }
+
+    .thumb-link:hover img {
+      transform: scale(1.04);
+    }
+
+    .play-badge {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(255, 77, 77, 0.92);
+      color: #fff;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
     }
 
     .card-body {
@@ -239,7 +258,7 @@
     <div class="container">
       <div class="badge">Featured Single: Built That Way</div>
       <h1>The Sound Doctor</h1>
-      <p>Watch the official music video for <strong>Built That Way</strong>, explore original New Jack Swing &amp; Latin grooves, animated chapters of <strong>Tommy &amp; Gilbert</strong>, and exclusive digital releases below.</p>
+      <p>Watch the official music video for <strong>Built That Way</strong>, explore animated chapters of <strong>Tommy &amp; Gilbert</strong>, and grab exclusive digital releases directly below.</p>
       <div class="hero-buttons">
         <a href="#videos" class="btn btn-primary">Watch Music Videos</a>
         <a href="#store" class="btn btn-gumroad">Visit the Store</a>
@@ -249,34 +268,39 @@
 
   <main class="container">
 
-    <!-- YOUTUBE MUSIC VIDEOS SECTION -->
+    <!-- FEATURED MUSIC VIDEOS SECTION -->
     <section id="videos">
       <h2 class="section-title">Featured Music Videos</h2>
-      <p class="section-sub">Stream official videos directly from YouTube (@thesounddoctor-MUSIC).</p>
+      <p class="section-sub">Click a video card below to watch on YouTube (@thesounddoctor-MUSIC).</p>
 
       <div class="grid">
-        <!-- VIDEO CARD 1: LIVE BUILT THAT WAY VIDEO -->
+        <!-- CARD 1: BUILT THAT WAY -->
         <div class="card">
-          <div class="video-box">
-            <iframe src="https://youtube.com" title="Built That Way - The Sound Doctor" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-          </div>
+          <a href="https://youtube.com" target="_blank" class="thumb-link">
+            <img src="built-that-way.jpg" alt="The Sound Doctor - Built That Way Music Video" />
+            <div class="play-badge">&#9654;</div>
+          </a>
           <div class="card-body">
             <div>
-              <div class="card-title">Built That Way — Official Music Video</div>
-              <p class="card-desc">High-energy New Jack Swing &amp; 90s funk-pop bounce by The Sound Doctor. Watch in full HD and subscribe on YouTube.</p>
+              <div class="card-title">Built That Way</div>
+              <p class="card-desc">Official music video release by The Sound Doctor. Watch in full HD and subscribe on YouTube for more tracks.</p>
             </div>
-            <a href="https://www.youtube.com/watch?v=bAQItzJQlqM" target="_blank" class="btn btn-primary" style="text-align:center;">Watch &amp; Subscribe on YouTube</a>
+            <a href="https://youtube.com" target="_blank" class="btn btn-primary" style="text-align:center;">Watch on YouTube</a>
           </div>
         </div>
 
-        <!-- VIDEO CARD 2: CHANNEL / UPCOMING RELEASE -->
+        <!-- CARD 2: TOMMY & GILBERT -->
         <div class="card">
-          <div class="card-body" style="justify-content:center; text-align:center; padding: 40px 24px;">
+          <a href="https://youtube.com" target="_blank" class="thumb-link">
+            <img src="tommy-gilbert.jpg" alt="Tommy & Gilbert Official Preview" />
+            <div class="play-badge">&#9654;</div>
+          </a>
+          <div class="card-body">
             <div>
-              <div class="card-title">More Videos &amp; Visual Stories</div>
-              <p class="card-desc">Check out upcoming music videos, Latin grooves, and animated previews of <strong>Tommy &amp; Gilbert</strong> on the official channel.</p>
+              <div class="card-title">Tommy &amp; Gilbert — Official Preview</div>
+              <p class="card-desc">Animated storybook preview and original soundtrack.</p>
             </div>
-            <a href="https://youtube.com" target="_blank" class="btn btn-primary" style="text-align:center;">Visit @thesounddoctor-MUSIC</a>
+            <a href="https://youtube.com" target="_blank" class="btn btn-primary" style="text-align:center;">Watch on YouTube</a>
           </div>
         </div>
       </div>
@@ -292,13 +316,12 @@
         <div class="card">
           <div class="card-body">
             <div>
-              <div class="card-title">Built That Way — Full HD Video &amp; Master Audio</div>
-              <p class="card-desc">Own the uncompressed Full HD music video and master audio track directly from The Sound Doctor.</p>
+              <div class="card-title">Tommy &amp; Gilbert — Chapter 1</div>
+              <p class="card-desc">Full animated storybook video and digital edition. Instant download after checkout.</p>
             </div>
             <div class="price-row">
-              <span class="price">Digital Release</span>
-              <!-- REPLACE WITH YOUR EXACT GUMROAD PRODUCT LINK -->
-              <a class="btn btn-gumroad" href="https://gumroad.com" target="_blank">Get on Gumroad</a>
+              <span class="price">$9.99</span>
+              <a class="btn btn-gumroad" href="https://gumroad.com" target="_blank">Buy on Gumroad</a>
             </div>
           </div>
         </div>
@@ -307,13 +330,12 @@
         <div class="card">
           <div class="card-body">
             <div>
-              <div class="card-title">Tommy &amp; Gilbert — Chapter 1</div>
-              <p class="card-desc">Full animated storybook video and digital edition. Instant download after checkout.</p>
+              <div class="card-title">Built That Way — Full HD Video &amp; Audio</div>
+              <p class="card-desc">High-quality master audio and uncompressed music video download.</p>
             </div>
             <div class="price-row">
-              <span class="price">Storybook</span>
-              <!-- REPLACE WITH YOUR EXACT GUMROAD PRODUCT LINK -->
-              <a class="btn btn-gumroad" href="https://gumroad.com" target="_blank">Get on Gumroad</a>
+              <span class="price">$4.99</span>
+              <a class="btn btn-gumroad" href="https://gumroad.com" target="_blank">Buy on Gumroad</a>
             </div>
           </div>
         </div>
@@ -322,12 +344,12 @@
         <div class="card">
           <div class="card-body">
             <div>
-              <div class="card-title">Full Catalog &amp; Bundles</div>
-              <p class="card-desc">Browse all available tracks, videos, and bundles in the official Gumroad store.</p>
+              <div class="card-title">Complete Bundle</div>
+              <p class="card-desc">Get all current chapters and music releases together in one bundle.</p>
             </div>
             <div class="price-row">
-              <span class="price">Storefront</span>
-              <a class="btn btn-gumroad" href="https://gumroad.com" target="_blank">Visit Store</a>
+              <span class="price">$14.99</span>
+              <a class="btn btn-gumroad" href="https://gumroad.com" target="_blank">Buy on Gumroad</a>
             </div>
           </div>
         </div>
@@ -336,8 +358,7 @@
 
     <!-- SOCIAL LINKS SECTION -->
     <section id="connect" style="text-align:center;">
-      <h2 class="section-title" style="justify-content:center;">Follow &amp; Connect</h2>
+      <h2 class="section-title">Follow &amp; Connect</h2>
       <p class="section-sub">Stay updated on new songs, animations, and releases.</p>
       <div class="social-bar">
         <a href="https://youtube.com" target="_blank" class="social-pill">YouTube (@thesounddoctor-MUSIC)</a>
-        <a href="https://gumroad.com" target="_blank" class="social-pill">Official Gumroad Store</a>
