@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Sound Doctor | Official Music, Videos & Store</title>
-  <script src="https://gumroad.com"></script>
   <style>
     :root {
       --bg: #0d0f14;
@@ -41,7 +40,6 @@
       padding: 0 20px;
     }
 
-    /* Header / Hero Banner */
     header {
       text-align: center;
       padding: 60px 20px 45px;
@@ -109,7 +107,6 @@
       color: #000;
     }
 
-    /* Sections */
     section {
       margin-top: 55px;
     }
@@ -126,7 +123,6 @@
       font-size: 0.98rem;
     }
 
-    /* Grids */
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -142,12 +138,11 @@
       flex-direction: column;
     }
 
-    /* Thumbnail Image Box with Play Badge */
     .thumb-link {
       position: relative;
       display: block;
       width: 100%;
-      padding-top: 56.25%; /* 16:9 Aspect Ratio */
+      padding-top: 56.25%;
       background: #111;
       overflow: hidden;
     }
@@ -218,7 +213,6 @@
       color: #fff;
     }
 
-    /* Social Bar */
     .social-bar {
       display: flex;
       justify-content: center;
@@ -260,7 +254,7 @@
       <h1>The Sound Doctor</h1>
       <p>Watch the official music video for <strong>Built That Way</strong>, explore the animated soundtrack for <strong>Tommy &amp; Gilbert's Tales</strong>, and grab exclusive digital releases directly below.</p>
       <div class="hero-buttons">
-        <a href="https://youtube.com" target="_blank" class="btn btn-primary">Watch "Built That Way"</a>
+        <a href="https://youtu.be/bAQItzJQlqM" data-yt="bAQItzJQlqM" target="_blank" class="btn btn-primary">Watch "Built That Way"</a>
         <a href="#store" class="btn btn-gumroad">Visit the Store</a>
       </div>
     </div>
@@ -276,8 +270,8 @@
       <div class="grid">
         <!-- CARD 1: BUILT THAT WAY -->
         <div class="card">
-          <a href="https://youtube.com" target="_blank" class="thumb-link">
-            <img src="https://ytimg.com" onerror="this.onerror=null;this.src='unnamed.jpg';" alt="The Sound Doctor - Built That Way Music Video" />
+          <a href="https://youtu.be/bAQItzJQlqM" data-yt="bAQItzJQlqM" target="_blank" class="thumb-link">
+            <img id="thumb-btw" src="unnamed.jpg" alt="The Sound Doctor - Built That Way Music Video" />
             <div class="play-badge">&#9654;</div>
           </a>
           <div class="card-body">
@@ -285,14 +279,14 @@
               <div class="card-title">Built That Way — Official Music Video</div>
               <p class="card-desc">High-energy New Jack Swing and 90s funk-pop bounce by The Sound Doctor. Watch in full HD and subscribe on YouTube.</p>
             </div>
-            <a href="https://youtube.com" target="_blank" class="btn btn-primary" style="text-align:center;">Watch Video on YouTube</a>
+            <a href="https://youtu.be/bAQItzJQlqM" data-yt="bAQItzJQlqM" target="_blank" class="btn btn-primary" style="text-align:center;">Watch Video on YouTube</a>
           </div>
         </div>
 
         <!-- CARD 2: TOMMY & GILBERT — DREAMS OF THE RIVER -->
         <div class="card">
-          <a href="https://youtube.com" target="_blank" class="thumb-link">
-            <img src="image_bf4b5364.jpg" alt="Tommy & Gilbert - Dreams of the River Soundtrack" />
+          <a href="https://youtu.be" data-yt="UO8R7BoWeMs" target="_blank" class="thumb-link">
+            <img id="thumb-tg" src="image_bf4b5364.jpg" alt="Tommy & Gilbert - Dreams of the River Soundtrack" />
             <div class="play-badge">&#9654;</div>
           </a>
           <div class="card-body">
@@ -300,7 +294,7 @@
               <div class="card-title">Tommy &amp; Gilbert — Dreams of the River</div>
               <p class="card-desc">Official soundtrack for Tommy &amp; Gilbert's Tales. Step into their animated world with this 2-minute musical adventure.</p>
             </div>
-            <a href="https://youtube.com" target="_blank" class="btn btn-primary" style="text-align:center;">Watch Video on YouTube</a>
+            <a href="https://youtu.be" data-yt="UO8R7BoWeMs" target="_blank" class="btn btn-primary" style="text-align:center;">Watch Video on YouTube</a>
           </div>
         </div>
       </div>
@@ -312,7 +306,6 @@
       <p class="section-sub">Instant digital downloads powered by Gumroad.</p>
 
       <div class="grid">
-        <!-- PRODUCT CARD 1 -->
         <div class="card">
           <div class="card-body">
             <div>
@@ -321,12 +314,11 @@
             </div>
             <div class="price-row">
               <span class="price">$4.99</span>
-              <a class="btn btn-gumroad" href="https://gumroad.com" target="_blank">Buy on Gumroad</a>
+              <a class="btn btn-gumroad" href="https://gumroad.com" data-store="true" target="_blank">Buy on Gumroad</a>
             </div>
           </div>
         </div>
 
-        <!-- PRODUCT CARD 2 -->
         <div class="card">
           <div class="card-body">
             <div>
@@ -335,12 +327,11 @@
             </div>
             <div class="price-row">
               <span class="price">$9.99</span>
-              <a class="btn btn-gumroad" href="https://gumroad.com" target="_blank">Buy on Gumroad</a>
+              <a class="btn btn-gumroad" href="https://gumroad.com" data-store="true" target="_blank">Buy on Gumroad</a>
             </div>
           </div>
         </div>
 
-        <!-- PRODUCT CARD 3 -->
         <div class="card">
           <div class="card-body">
             <div>
@@ -349,7 +340,7 @@
             </div>
             <div class="price-row">
               <span class="price">$14.99</span>
-              <a class="btn btn-gumroad" href="https://gumroad.com" target="_blank">Buy on Gumroad</a>
+              <a class="btn btn-gumroad" href="https://gumroad.com" data-store="true" target="_blank">Buy on Gumroad</a>
             </div>
           </div>
         </div>
@@ -358,3 +349,6 @@
 
     <!-- SOCIAL LINKS SECTION -->
     <section id="connect" style="text-align:center;">
+      <h2 class="section-title">Follow &amp; Connect</h2>
+      <p class="section-sub">Stay updated on new songs, animations, and releases.</p>
+      <div class="social-bar">
