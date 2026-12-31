@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Official Hub | Music, Videos & Store</title>
+  <!-- Gumroad Overlay Script (Lets buyers purchase right on your page) -->
+  <script src="https://gumroad.com"></script>
+  <style>
+    :root {
+      --bg: #0d0f14;
+      --card: #161a23;
+      --border: #262c3a;
+      --text: #f4f6fb;
+      --muted: #9aa4b8;
+      --accent: #ff4d4d;
+      --accent-hover: #ff3333;
+      --gumroad: #ff90e8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 60px;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header / Hero */
+    header {
+      text-align: center;
+      padding: 60px 20px 45px;
+      background: radial-gradient(circle at top, #1f2536 0%, var(--bg) 70%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto 28px;
+      font-size: 1.1rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 26px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #fff;
+    }
+
+    .btn-gumroad {
+      background-color: var(--gumroad);
+      color: #000;
+    }
+
+    /* Sections */
+    section {
+      margin-top: 55px;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      margin-bottom: 24px;
+      font-size: 0.98rem;
+    }
+
+    /* Grids */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Responsive YouTube Video Wrapper */
+    .video-box {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%; /* 16:9 Aspect Ratio */
+      background: #000;
+    }
+
+    .video-box iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .card-body {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .card-desc {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .price {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    /* Social Bar */
+    .social-bar {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .social-pill {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: border-color 0.2s;
+    }
+
+    .social-pill:hover {
+      border-color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 70px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <header>
+    <div class="container">
+      <h1>Music, Videos & Stories</h1>
+      <p>Watch the latest music videos, explore animated chapters of <strong>Tommy &amp; Gilbert</strong>, and grab exclusive digital releases directly below.</p>
+      <div class="hero-buttons">
+        <a href="#videos" class="btn btn-primary">Watch Music Videos</a>
+        <a href="#store" class="btn btn-gumroad">Visit the Store</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- YOUTUBE MUSIC VIDEOS SECTION -->
+    <section id="videos">
+      <h2 class="section-title">Featured Music Videos</h2>
+      <p class="section-sub">Stream official videos directly from YouTube.</p>
+
+      <div class="grid">
+        <!-- VIDEO CARD 1 -->
+        <div class="card">
+          <div class="video-box">
+            <!-- REPLACE 'VIDEO_ID_1' WITH YOUR YOUTUBE VIDEO ID -->
+            <iframe src="https://youtube.com" title="Music Video 1" allowfullscreen></iframe>
+          </div>
+          <div class="card-body">
+            <div>
+              <div class="card-title">You Aren't Built That Way</div>
+              <p class="card-desc">Official music video release. Watch in full HD and subscribe on YouTube for more tracks.</p>
+            </div>
+            <a href="https://youtube.com" target="_blank" class="btn btn-primary" style="text-align:center;">Watch on YouTube</a>
+          </div>
+        </div>
+
+        <!-- VIDEO CARD 2 -->
+        <div class="card">
+          <div class="video-box">
+            <!-- REPLACE 'VIDEO_ID_2' WITH YOUR YOUTUBE VIDEO ID -->
+            <iframe src="https://youtube.com" title="Music Video 2" allowfullscreen></iframe>
+          </div>
+          <div class="card-body">
+            <div>
+              <div class="card-title">Tommy &amp; Gilbert — Official Preview</div>
+              <p class="card-desc">Animated storybook preview and original soundtrack.</p>
+            </div>
+            <a href="https://youtube.com" target="_blank" class="btn btn-primary" style="text-align:center;">Watch on YouTube</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GUMROAD STOREFRONT SECTION -->
+    <section id="store">
+      <h2 class="section-title">Digital Store</h2>
+      <p class="section-sub">Instant digital downloads powered by Gumroad.</p>
+
+      <div class="grid">
+        <!-- PRODUCT CARD 1 -->
+        <div class="card">
+          <div class="card-body">
+            <div>
+              <div class="card-title">Tommy &amp; Gilbert — Chapter 1</div>
+              <p class="card-desc">Full animated storybook video and digital edition. Instant download after checkout.</p>
+            </div>
+            <div class="price-row">
+              <span class="price">$9.99</span>
+              <!-- REPLACE HREF WITH YOUR ACTUAL GUMROAD PRODUCT LINK -->
+              <a class="btn btn-gumroad" href="https://gumroad.com">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCT CARD 2 -->
+        <div class="card">
+          <div class="card-body">
+            <div>
+              <div class="card-title">Exclusive Music &amp; Track Pack</div>
+              <p class="card-desc">High-quality audio files, bonus tracks, and behind-the-scenes releases.</p>
+            </div>
+            <div class="price-row">
+              <span class="price">$4.99</span>
+              <!-- REPLACE HREF WITH YOUR ACTUAL GUMROAD PRODUCT LINK -->
+              <a class="btn btn-gumroad" href="https://gumroad.com">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCT CARD 3 -->
+        <div class="card">
+          <div class="card-body">
+            <div>
+              <div class="card-title">Complete Bundle</div>
+              <p class="card-desc">Get all current chapters and music releases together in one bundle.</p>
+            </div>
+            <div class="price-row">
+              <span class="price">$14.99</span>
+              <!-- REPLACE HREF WITH YOUR ACTUAL GUMROAD PRODUCT LINK -->
+              <a class="btn btn-gumroad" href="https://gumroad.com">Buy Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL LINKS SECTION -->
+    <section id="connect" style="text-align:center;">
+      <h2 class="section-title" style="justify-content:center;">Follow &amp; Connect</h2>
+      <p class="section-sub">Stay updated on new songs, animations, and releases.</p>
+      <div class="social-bar">
+        <a href="https://youtube.com" target="_blank" class="social-pill">YouTube</a>
+        <a href="https://tiktok.com" target="_blank" class="social-pill">TikTok</a>
+        <a href="https://gumroad.com" target="_blank" class="social-pill">Gumroad Profile</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 All Rights Reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
