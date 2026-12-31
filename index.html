@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Official Hub | Music, Videos & Store</title>
+  <title>Built That Way | Official Music, Videos & Store</title>
   <!-- Gumroad Overlay Script (Lets buyers purchase right on your page) -->
   <script src="https://gumroad.com"></script>
   <style>
@@ -43,7 +43,7 @@
       padding: 0 20px;
     }
 
-    /* Header / Hero */
+    /* Header / Hero Banner */
     header {
       text-align: center;
       padding: 60px 20px 45px;
@@ -51,8 +51,22 @@
       border-bottom: 1px solid var(--border);
     }
 
+    .badge {
+      display: inline-block;
+      background: rgba(255, 77, 77, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(255, 77, 77, 0.4);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 14px;
+    }
+
     header h1 {
-      font-size: 2.5rem;
+      font-size: 2.6rem;
       font-weight: 800;
       letter-spacing: -0.5px;
       margin-bottom: 12px;
@@ -220,11 +234,12 @@
 </head>
 <body>
 
-  <!-- HERO SECTION -->
+  <!-- HERO BANNER -->
   <header>
     <div class="container">
-      <h1>Music, Videos & Stories</h1>
-      <p>Watch the latest music videos, explore animated chapters of <strong>Tommy &amp; Gilbert</strong>, and grab exclusive digital releases directly below.</p>
+      <div class="badge">Featured Single: Built That Way</div>
+      <h1>Music, Videos &amp; Stories</h1>
+      <p>Watch the official video for <strong>Built That Way</strong>, explore animated chapters of <strong>Tommy &amp; Gilbert</strong>, and grab exclusive digital releases directly below.</p>
       <div class="hero-buttons">
         <a href="#videos" class="btn btn-primary">Watch Music Videos</a>
         <a href="#store" class="btn btn-gumroad">Visit the Store</a>
@@ -244,11 +259,11 @@
         <div class="card">
           <div class="video-box">
             <!-- REPLACE 'VIDEO_ID_1' WITH YOUR YOUTUBE VIDEO ID -->
-            <iframe src="https://youtube.com" title="Music Video 1" allowfullscreen></iframe>
+            <iframe src="https://youtube.com" title="Built That Way" allowfullscreen></iframe>
           </div>
           <div class="card-body">
             <div>
-              <div class="card-title">You Aren't Built That Way</div>
+              <div class="card-title">Built That Way</div>
               <p class="card-desc">Official music video release. Watch in full HD and subscribe on YouTube for more tracks.</p>
             </div>
             <a href="https://youtube.com" target="_blank" class="btn btn-primary" style="text-align:center;">Watch on YouTube</a>
@@ -259,7 +274,7 @@
         <div class="card">
           <div class="video-box">
             <!-- REPLACE 'VIDEO_ID_2' WITH YOUR YOUTUBE VIDEO ID -->
-            <iframe src="https://youtube.com" title="Music Video 2" allowfullscreen></iframe>
+            <iframe src="https://youtube.com" title="Tommy & Gilbert Official Preview" allowfullscreen></iframe>
           </div>
           <div class="card-body">
             <div>
