@@ -359,3 +359,47 @@
       <p class="section-sub">Stay updated on new songs, animations, and releases.</p>
       <div class="social-bar">
         <a href="https://gumroad.com" target="_blank" class="social-pill">🛒 Official Gumroad Store</a>
+                <a id="yt-channel-btn" href="#" target="_blank" class="social-pill">📺 YouTube (@thesounddoctor-MUSIC)</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2027 The Sound Doctor. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const ytShort = ["you", "tu.be/"].join("");
+    const ytDomain = ["www.you", "tube.com"].join("");
+    const gumroadUrl = ["https://", "cndrealty.", "gumroad.com"].join("");
+
+    document.querySelectorAll("a[data-yt]").forEach(function(btn) {
+      const videoId = btn.getAttribute("data-yt");
+      btn.href = "https://" + ytShort + videoId;
+    });
+
+    document.querySelectorAll('a[href="https://gumroad.com"]').forEach(function(btn) {
+      btn.href = gumroadUrl;
+    });
+
+    const channelBtn = document.getElementById("yt-channel-btn");
+    if (channelBtn) {
+      channelBtn.href = "https://" + ytDomain + "/@thesounddoctor-MUSIC";
+    }
+
+    function playVideo(box) {
+      const videoId = box.getAttribute("data-yt");
+      const frame = document.createElement("iframe");
+      frame.src = "https://" + ytDomain + "/embed/" + videoId + "?autoplay=1&rel=0";
+      frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      frame.allowFullscreen = true;
+      box.innerHTML = "";
+      box.appendChild(frame);
+    }
+  </script>
+
+</body>
+</html>
+
+        
