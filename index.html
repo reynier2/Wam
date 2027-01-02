@@ -145,14 +145,20 @@
       padding-top: 56.25%;
       background: #111;
       overflow: hidden;
+      cursor: pointer;
     }
 
-    .thumb-link img {
+    .thumb-link img,
+    .thumb-link iframe {
       position: absolute;
       top: 0;
       left: 0;
       width: 100%;
       height: 100%;
+      border: 0;
+    }
+
+    .thumb-link img {
       object-fit: cover;
       transition: transform 0.25s ease;
     }
@@ -254,7 +260,7 @@
       <h1>The Sound Doctor</h1>
       <p>Watch the official music video for <strong>Built That Way</strong>, explore the animated soundtrack for <strong>Tommy &amp; Gilbert's Tales</strong>, and grab exclusive digital releases directly below.</p>
       <div class="hero-buttons">
-        <a href="https://youtu.be/bAQItzJQlqM" data-yt="bAQItzJQlqM" target="_blank" class="btn btn-primary">Watch "Built That Way"</a>
+        <a href="#videos" data-yt="bAQItzJQlqM" class="btn btn-primary">Watch "Built That Way"</a>
         <a href="#store" class="btn btn-gumroad">Visit the Store</a>
       </div>
     </div>
@@ -265,43 +271,39 @@
     <!-- FEATURED MUSIC VIDEOS SECTION -->
     <section id="videos">
       <h2 class="section-title">Featured Music Videos</h2>
-      <p class="section-sub">Click a cover below to jump straight to the video on YouTube.</p>
+      <p class="section-sub">Click a cover below to play the video right here on the page.</p>
 
       <div class="grid">
         <!-- CARD 1: BUILT THAT WAY -->
         <div class="card">
-          <a href="https://youtu.be/bAQItzJQlqM" data-yt="bAQItzJQlqM" target="_blank" class="thumb-link">
+          <div class="thumb-link" data-yt="bAQItzJQlqM" onclick="playOnPage(this)">
             <img id="thumb-btw" src="unnamed.jpg" alt="The Sound Doctor - Built That Way Music Video" />
-            <div class="play-badge">&#9654;</div>
-          </a>
+            <div class="play-badge">▶</div>
+          </div>
           <div class="card-body">
             <div>
               <div class="card-title">Built That Way — Official Music Video</div>
               <p class="card-desc">High-energy New Jack Swing and 90s funk-pop bounce by The Sound Doctor. Watch in full HD and subscribe on YouTube.</p>
             </div>
-            <a href="https://youtu.be/bAQItzJQlqM" data-yt="bAQItzJQlqM" target="_blank" class="btn btn-primary" style="text-align:center;">Watch Video on YouTube</a>
+            <a href="#" data-yt="bAQItzJQlqM" target="_blank" class="btn btn-primary" style="text-align:center;">Watch Video on YouTube</a>
           </div>
         </div>
+
         <!-- CARD 2: TOMMY & GILBERT — DREAMS OF THE RIVER -->
         <div class="card">
-          <div class="video-wrapper">
-            <iframe 
-              src="https://youtube.com" 
-              title="Tommy & Gilbert — Dreams of the River"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-              allowfullscreen>
-            </iframe>
+          <div class="thumb-link" data-yt="UO8R7BoWeMs" onclick="playOnPage(this)">
+            <img id="thumb-tg" src="image_bf4b5364.jpg" alt="Tommy & Gilbert - Dreams of the River Soundtrack" />
+            <div class="play-badge">▶</div>
           </div>
           <div class="card-body">
             <div>
               <div class="card-title">Tommy &amp; Gilbert — Dreams of the River</div>
               <p class="card-desc">Official soundtrack for Tommy &amp; Gilbert's Tales. Step into their animated world with this 2-minute musical adventure.</p>
             </div>
-            <a href="https://youtu.be" target="_blank" class="btn btn-primary" style="text-align:center;">Watch Video on YouTube</a>
+            <a href="#" data-yt="UO8R7BoWeMs" target="_blank" class="btn btn-primary" style="text-align:center;">Watch Video on YouTube</a>
           </div>
         </div>
-
-  
+      </div>
     </section>
 
     <!-- GUMROAD STOREFRONT SECTION -->
@@ -318,7 +320,7 @@
             </div>
             <div class="price-row">
               <span class="price">$4.99</span>
-              <a class="btn btn-gumroad" href="https://gumroad.com" data-store="true" target="_blank">Buy on Gumroad</a>
+              <a class="btn btn-gumroad" href="https://gumroad.com" target="_blank">Buy on Gumroad</a>
             </div>
           </div>
         </div>
@@ -331,7 +333,7 @@
             </div>
             <div class="price-row">
               <span class="price">$9.99</span>
-              <a class="btn btn-gumroad" href="https://gumroad.com" data-store="true" target="_blank">Buy on Gumroad</a>
+              <a class="btn btn-gumroad" href="https://gumroad.com" target="_blank">Buy on Gumroad</a>
             </div>
           </div>
         </div>
@@ -344,7 +346,7 @@
             </div>
             <div class="price-row">
               <span class="price">$14.99</span>
-              <a class="btn btn-gumroad" href="https://gumroad.com" data-store="true" target="_blank">Buy on Gumroad</a>
+              <a class="btn btn-gumroad" href="https://gumroad.com" target="_blank">Buy on Gumroad</a>
             </div>
           </div>
         </div>
@@ -356,3 +358,10 @@
       <h2 class="section-title">Follow &amp; Connect</h2>
       <p class="section-sub">Stay updated on new songs, animations, and releases.</p>
       <div class="social-bar">
+        <a href="https://gumroad.com" target="_blank" class="social-pill">🛒 Gumroad Store</a>
+        <a href="https://youtube.com" target="_blank" class="social-pill">📺 YouTube</a>
+      </div>
+    </section>
+
+  </main>
+
